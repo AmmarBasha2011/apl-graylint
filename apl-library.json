@@ -1,0 +1,20 @@
+{
+  "name": "graylint",
+  "package": "graylint",
+  "version": "1.0.0",
+  "title": "مكتبة graylint للغة APL",
+  "description": "مكتبة graylint للغة APL. كلمات عربية للغة APL تلف حزمة graylint.",
+  "entry": "graylint_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "graylint"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "graylint"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-graylint"
+}
