@@ -1,3 +1,5 @@
+Last updated: 2026-12-13
+
 # مكتبة graylint للغة APL
 
 مكتبة graylint للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `graylint`.
